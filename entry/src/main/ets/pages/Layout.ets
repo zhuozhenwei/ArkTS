@@ -43,11 +43,11 @@ struct Layout {
       Tabs({ barPosition: BarPosition.End }) {
         ForEach(this.tabData, (item: TabClass, index: number) => {
           TabContent() {
-            if (this.currentIndex == 0) {
+            if (index == 0) {
               Recommend()
-            } else if (this.currentIndex == 1) {
+            } else if (index == 1) {
               Find()
-            } else if (this.currentIndex == 2) {
+            } else if (index == 2) {
               Moment()
             } else {
               Mine()
